@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tgolmsk.github.io/wujie-iphone-group-control/sitemap.xml

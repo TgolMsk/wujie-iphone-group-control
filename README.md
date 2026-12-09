@@ -4,19 +4,21 @@
 
 <h1 align="center">无界：iPhone 群控系统</h1>
 
-<p align="center">在一个网页里同时查看和操作多台 iPhone。不用越狱，不需要 Mac。</p>
+<p align="center">免越狱的苹果手机群控：在一个网页里同时查看和操作多台 iPhone，不需要 Mac。</p>
 
 <p align="center">
   <a href="https://iosqk.mixduo.cn/?utm_source=github&utm_medium=readme&utm_campaign=wujie"><b>官网 iosqk.mixduo.cn</b></a> ·
   <a href="https://iosqk.mixduo.cn/signup?utm_source=github&utm_medium=readme&utm_campaign=wujie"><b>免费注册</b></a> ·
   <a href="docs/features.md">功能详解</a> ·
   <a href="docs/getting-started.md">上手步骤</a> ·
-  <a href="docs/faq.md">常见问题</a>
+  <a href="docs/faq.md">常见问题</a> ·
+  <a href="https://tgolmsk.github.io/wujie-iphone-group-control/">产品介绍页</a> ·
+  <a href="README.en.md">English</a>
 </p>
 
 无界是给团队用的 iPhone 群控系统。每台手机配一个拇指大小的控制器、装一个「无界」App，扫码接入后，就能在电脑浏览器的中控台里看到每台手机的实时画面，直接点击、滑动和输入；也可以选一批手机同步操作，或者交给脚本、定时任务和 AI 按步骤完成。
 
-适合测试机、客服机、自家账号的日常运营和展厅演示机这类由团队统一管理的手机。
+适合测试机、客服机、自家账号的日常运营和展厅演示机这类由团队统一管理的手机。常见叫法有 iPhone 群控、iOS 群控、苹果手机群控、多台手机同屏控制，指的都是这类用法。
 
 ![无界中控台设备墙：8 台 iPhone 的实时缩略图、在线状态、电量和分组](images/console-device-wall.webp)
 
@@ -83,6 +85,13 @@
 
 完整步骤见 [上手步骤](docs/getting-started.md)。
 
+## 指南
+
+- [免越狱 iPhone 群控怎么做：需要准备什么、能做什么、做不到什么](guides/iphone-group-control-without-jailbreak.md)
+- [多台 iPhone 批量操作：群控同步、批量脚本和定时任务怎么选](guides/batch-control-multiple-iphones.md)
+- [iPhone 自动化脚本：录制、找图找字、条件和循环](guides/iphone-automation-scripts.md)
+- [用 AI 操作 iPhone：AI 任务、付款保护和 MCP 接入](guides/ai-control-iphone-mcp.md)
+
 ## 使用须知
 
 需要准备的：
@@ -112,6 +121,7 @@
 ## 官网与联系
 
 - 官网、注册和联系方式：<https://iosqk.mixduo.cn/?utm_source=github&utm_medium=readme&utm_campaign=wujie>
+- 产品介绍页：<https://tgolmsk.github.io/wujie-iphone-group-control/>
 - 联系我们：<https://iosqk.mixduo.cn/?utm_source=github&utm_medium=readme&utm_campaign=wujie#contact>
 - 隐私政策：<https://iosqk.mixduo.cn/privacy>
 - 源码未公开，本仓库只提供功能介绍和截图。
