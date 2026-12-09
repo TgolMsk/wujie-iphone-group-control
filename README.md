@@ -4,7 +4,7 @@
 
 <h1 align="center">无界：iPhone 群控系统</h1>
 
-<p align="center">免越狱的苹果手机群控：在一个网页里同时查看和操作多台 iPhone，不需要 Mac。</p>
+<p align="center">免越狱的 iOS群控系统：在一个网页里同时查看和操作多台 iPhone，不需要 Mac。</p>
 
 <p align="center">
   <a href="https://iosqk.mixduo.cn/?utm_source=github&utm_medium=readme&utm_campaign=wujie"><b>官网 iosqk.mixduo.cn</b></a> ·
@@ -18,7 +18,7 @@
 
 无界是给团队用的 iPhone 群控系统。每台手机配一个拇指大小的控制器、装一个「无界」App，扫码接入后，就能在电脑浏览器的中控台里看到每台手机的实时画面，直接点击、滑动和输入；也可以选一批手机同步操作，或者交给脚本、定时任务和 AI 按步骤完成。
 
-适合测试机、客服机、自家账号的日常运营和展厅演示机这类由团队统一管理的手机。常见叫法有 iPhone 群控、iOS 群控、苹果手机群控、多台手机同屏控制，指的都是这类用法。
+适合测试机、客服机、自家账号的日常运营和展厅演示机这类由团队统一管理的手机。常见叫法有 iPhone 群控、iOS群控系统、iOS 群控、苹果手机群控、多台手机同屏控制，指的都是这类用法。
 
 ![无界中控台设备墙：8 台 iPhone 的实时缩略图、在线状态、电量和分组](images/console-device-wall.webp)
 
